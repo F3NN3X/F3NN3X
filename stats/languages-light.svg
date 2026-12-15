@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="350" height="206" viewBox="0 0 350 206" fill="none" role="img" aria-labelledby="title desc">
 <title id="title">Most used languages</title>
-<desc id="desc">TypeScript 58.7%, JavaScript 10.8%, C# 9.8%, Rust 4.3%, PHP 3.4%, HTML 3.2%, Other 9.8%</desc>
+<desc id="desc">TypeScript 58.6%, JavaScript 10.8%, C# 9.8%, Rust 4.4%, PHP 3.4%, HTML 3.2%, Other 9.8%</desc>
 <style>
   text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #1f2328; }
   .label { font-size: 14px; }
@@ -22,11 +22,11 @@
 <rect x="0.5" y="0.5" width="349" height="205" rx="6" fill="none" stroke="none"/>
 <text x="20" y="28" class="col">MOST USED LANGUAGES</text>
 <mask id="bar"><rect class="grow" x="20" y="48" width="310" height="10" rx="5" fill="#fff"/></mask>
-<g mask="url(#bar)"><rect x="20.00" y="48" width="174.91" height="10" fill="#3178c6"/><rect x="196.91" y="48" width="32.13" height="10" fill="#f1e05a"/><rect x="231.04" y="48" width="29.20" height="10" fill="#7355dd"/><rect x="262.23" y="48" width="12.71" height="10" fill="#dea584"/><rect x="276.95" y="48" width="10.27" height="10" fill="#4F5D95"/><rect x="289.22" y="48" width="9.45" height="10" fill="#e34c26"/><rect x="300.67" y="48" width="29.33" height="10" fill="#8c959f"/></g>
-<g transform="translate(20 84)"><g class="fade" style="animation-delay: 200ms"><circle cx="5" cy="6" r="5" fill="#3178c6"/><text x="16" y="11" class="label">TypeScript <tspan class="secondary">58.7%</tspan></text></g></g>
+<g mask="url(#bar)"><rect x="20.00" y="48" width="174.61" height="10" fill="#3178c6"/><rect x="196.61" y="48" width="32.07" height="10" fill="#f1e05a"/><rect x="230.68" y="48" width="29.13" height="10" fill="#7355dd"/><rect x="261.81" y="48" width="13.25" height="10" fill="#dea584"/><rect x="277.05" y="48" width="10.25" height="10" fill="#4F5D95"/><rect x="289.30" y="48" width="9.43" height="10" fill="#e34c26"/><rect x="300.74" y="48" width="29.26" height="10" fill="#8c959f"/></g>
+<g transform="translate(20 84)"><g class="fade" style="animation-delay: 200ms"><circle cx="5" cy="6" r="5" fill="#3178c6"/><text x="16" y="11" class="label">TypeScript <tspan class="secondary">58.6%</tspan></text></g></g>
 <g transform="translate(175 84)"><g class="fade" style="animation-delay: 270ms"><circle cx="5" cy="6" r="5" fill="#f1e05a"/><text x="16" y="11" class="label">JavaScript <tspan class="secondary">10.8%</tspan></text></g></g>
 <g transform="translate(20 116)"><g class="fade" style="animation-delay: 340ms"><circle cx="5" cy="6" r="5" fill="#7355dd"/><text x="16" y="11" class="label">C# <tspan class="secondary">9.8%</tspan></text></g></g>
-<g transform="translate(175 116)"><g class="fade" style="animation-delay: 410ms"><circle cx="5" cy="6" r="5" fill="#dea584"/><text x="16" y="11" class="label">Rust <tspan class="secondary">4.3%</tspan></text></g></g>
+<g transform="translate(175 116)"><g class="fade" style="animation-delay: 410ms"><circle cx="5" cy="6" r="5" fill="#dea584"/><text x="16" y="11" class="label">Rust <tspan class="secondary">4.4%</tspan></text></g></g>
 <g transform="translate(20 148)"><g class="fade" style="animation-delay: 480ms"><circle cx="5" cy="6" r="5" fill="#4F5D95"/><text x="16" y="11" class="label">PHP <tspan class="secondary">3.4%</tspan></text></g></g>
 <g transform="translate(175 148)"><g class="fade" style="animation-delay: 550ms"><circle cx="5" cy="6" r="5" fill="#e34c26"/><text x="16" y="11" class="label">HTML <tspan class="secondary">3.2%</tspan></text></g></g>
 <g transform="translate(20 180)"><g class="fade" style="animation-delay: 620ms"><circle cx="5" cy="6" r="5" fill="#8c959f"/><text x="16" y="11" class="label">Other <tspan class="secondary">9.8%</tspan></text></g></g>
