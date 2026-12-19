@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="350" height="195" viewBox="0 0 350 195" fill="none" role="img" aria-labelledby="title desc">
 <title id="title">Commit types</title>
-<desc id="desc">feat 40.1%, fix 20.7%, docs 10.1%, chore 9.4%, ci 4.8%, Other 14.7%</desc>
+<desc id="desc">feat 40.1%, fix 20.6%, docs 10.2%, chore 9.7%, ci 4.9%, Other 14.4%</desc>
 <style>
   text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc; }
   .label { font-size: 14px; }
@@ -22,11 +22,11 @@
 <rect x="0.5" y="0.5" width="349" height="194" rx="6" fill="none" stroke="none"/>
 <text x="20" y="28" class="col">COMMIT TYPES</text>
 <mask id="bar"><rect class="grow" x="20" y="48" width="310" height="10" rx="5" fill="#fff"/></mask>
-<g mask="url(#bar)"><rect x="20.00" y="48" width="120.28" height="10" fill="#2da44e"/><rect x="142.28" y="48" width="62.21" height="10" fill="#cf222e"/><rect x="206.49" y="48" width="30.41" height="10" fill="#0969da"/><rect x="238.90" y="48" width="28.34" height="10" fill="#6e7781"/><rect x="269.24" y="48" width="14.52" height="10" fill="#1b7c83"/><rect x="285.76" y="48" width="44.24" height="10" fill="#6e7681"/></g>
+<g mask="url(#bar)"><rect x="20.00" y="48" width="120.42" height="10" fill="#2da44e"/><rect x="142.42" y="48" width="61.95" height="10" fill="#cf222e"/><rect x="206.37" y="48" width="30.63" height="10" fill="#0969da"/><rect x="238.99" y="48" width="29.23" height="10" fill="#6e7781"/><rect x="270.23" y="48" width="14.62" height="10" fill="#1b7c83"/><rect x="286.84" y="48" width="43.16" height="10" fill="#6e7681"/></g>
 <g transform="translate(20 84)"><g class="fade" style="animation-delay: 200ms"><circle cx="5" cy="6" r="5" fill="#2da44e"/><text x="16" y="11" class="label">feat <tspan class="secondary">40.1%</tspan></text></g></g>
-<g transform="translate(175 84)"><g class="fade" style="animation-delay: 270ms"><circle cx="5" cy="6" r="5" fill="#cf222e"/><text x="16" y="11" class="label">fix <tspan class="secondary">20.7%</tspan></text></g></g>
-<g transform="translate(20 116)"><g class="fade" style="animation-delay: 340ms"><circle cx="5" cy="6" r="5" fill="#0969da"/><text x="16" y="11" class="label">docs <tspan class="secondary">10.1%</tspan></text></g></g>
-<g transform="translate(175 116)"><g class="fade" style="animation-delay: 410ms"><circle cx="5" cy="6" r="5" fill="#6e7781"/><text x="16" y="11" class="label">chore <tspan class="secondary">9.4%</tspan></text></g></g>
-<g transform="translate(20 148)"><g class="fade" style="animation-delay: 480ms"><circle cx="5" cy="6" r="5" fill="#1b7c83"/><text x="16" y="11" class="label">ci <tspan class="secondary">4.8%</tspan></text></g></g>
-<g transform="translate(175 148)"><g class="fade" style="animation-delay: 550ms"><circle cx="5" cy="6" r="5" fill="#6e7681"/><text x="16" y="11" class="label">Other <tspan class="secondary">14.7%</tspan></text></g></g>
+<g transform="translate(175 84)"><g class="fade" style="animation-delay: 270ms"><circle cx="5" cy="6" r="5" fill="#cf222e"/><text x="16" y="11" class="label">fix <tspan class="secondary">20.6%</tspan></text></g></g>
+<g transform="translate(20 116)"><g class="fade" style="animation-delay: 340ms"><circle cx="5" cy="6" r="5" fill="#0969da"/><text x="16" y="11" class="label">docs <tspan class="secondary">10.2%</tspan></text></g></g>
+<g transform="translate(175 116)"><g class="fade" style="animation-delay: 410ms"><circle cx="5" cy="6" r="5" fill="#6e7781"/><text x="16" y="11" class="label">chore <tspan class="secondary">9.7%</tspan></text></g></g>
+<g transform="translate(20 148)"><g class="fade" style="animation-delay: 480ms"><circle cx="5" cy="6" r="5" fill="#1b7c83"/><text x="16" y="11" class="label">ci <tspan class="secondary">4.9%</tspan></text></g></g>
+<g transform="translate(175 148)"><g class="fade" style="animation-delay: 550ms"><circle cx="5" cy="6" r="5" fill="#6e7681"/><text x="16" y="11" class="label">Other <tspan class="secondary">14.4%</tspan></text></g></g>
 </svg>
